@@ -1,0 +1,6 @@
+{
+  "name": "FOCUS & FORCE",
+  "description": "مساحة الطالب الجزائري المقبل على شهادة البكالوريا مع انترو سلم زمني أفقي تفاعلي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
